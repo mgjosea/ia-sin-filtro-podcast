@@ -7,7 +7,7 @@
     <link>https://mgjosea.github.io/ia-sin-filtro-podcast/</link>
     <language>es-ES</language>
     <copyright>© 2026 IA Sin Filtro</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 08:00:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:00:03 +0000</lastBuildDate>
     <managingEditor>jose.iasinfiltro@gmail.com (José IA)</managingEditor>
     <webMaster>jose.iasinfiltro@gmail.com (José IA)</webMaster>
     <description>IA Sin Filtro es tu dosis semanal de 5 minutos sobre Inteligencia Artificial, Machine Learning y tecnologías emergentes, explicada de forma directa, rigurosa y sin tecnicismos innecesarios. Cada jueves, una píldora pedagógica escalonada para entender cómo la IA transforma el trabajo, la sociedad y el futuro.</description>
@@ -115,7 +115,7 @@
       <title>¿Cómo aprende una IA? La metáfora de cómo aprende un niño</title>
       <itunes:title>¿Cómo aprende una IA? La metáfora de cómo aprende un niño</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
-      <description><![CDATA[¿Cómo aprende una IA? La metáfora de cómo aprende un niño. Concepto clave: Ejemplos, repetición y corrección de errores sin necesidad de código complejo. Píldora pedagógica de 5 minutos conducida por José IA.]]></description>
+      <description>¿Cómo aprende una IA? La metáfora de cómo aprende un niño. Concepto clave: Ejemplos, repetición y corrección de errores sin necesidad de código complejo. Píldora pedagógica de 5 minutos conducida por José IA.</description>
       <itunes:summary>¿Cómo aprende una IA? La metáfora de cómo aprende un niño. Concepto clave: Ejemplos, repetición y corrección de errores sin necesidad de código complejo. Píldora pedagógica de 5 minutos conducida por José IA.</itunes:summary>
       <pubDate>Thu, 26 Nov 2026 08:00:02 +0000</pubDate>
       <enclosure url="https://mgjosea.github.io/ia-sin-filtro-podcast/episodes/Temporada_1_Episodio_5_Como_aprende_una_IA_La_metafora_de_como_aprende_un_nino.mp3?v=1" length="8752532" type="audio/mpeg"/>
@@ -124,6 +124,23 @@
       <itunes:season>1</itunes:season>
       <itunes:episode>5</itunes:episode>
       <podcast:transcript url="https://mgjosea.github.io/ia-sin-filtro-podcast/transcripts/guion_ep05.txt" type="text/plain" language="es"/>
+      <itunes:author>José IA</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://mgjosea.github.io/ia-sin-filtro-podcast/cover.jpg"/>
+    </item>
+    <item>
+      <title>El Test de Turing: ¿Humano o Algoritmo?</title>
+      <itunes:title>El Test de Turing: ¿Humano o Algoritmo?</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description><![CDATA[El Test de Turing: ¿Humano o Algoritmo?. Concepto clave: Cómo funciona el juego de imitación de Alan Turing y por qué modelos como ChatGPT ya superan la prueba. Píldora pedagógica de 5 minutos conducida por José IA.]]></description>
+      <itunes:summary>El Test de Turing: ¿Humano o Algoritmo?. Concepto clave: Cómo funciona el juego de imitación de Alan Turing y por qué modelos como ChatGPT ya superan la prueba. Píldora pedagógica de 5 minutos conducida por José IA.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 08:00:03 +0000</pubDate>
+      <enclosure url="https://mgjosea.github.io/ia-sin-filtro-podcast/episodes/Temporada_1_Episodio_6_El_Test_de_Turing_Humano_o_Algoritmo.mp3?v=1" length="10939707" type="audio/mpeg"/>
+      <guid isPermaLink="false">ia-sin-filtro-s1-e6</guid>
+      <itunes:duration>05:51</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <podcast:transcript url="https://mgjosea.github.io/ia-sin-filtro-podcast/transcripts/guion_ep06.txt" type="text/plain" language="es"/>
       <itunes:author>José IA</itunes:author>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://mgjosea.github.io/ia-sin-filtro-podcast/cover.jpg"/>
