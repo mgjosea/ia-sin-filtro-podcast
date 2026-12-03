@@ -183,11 +183,14 @@ def publish_episode(
           <source src="episodes/{audio_filename}?v=1" type="audio/mpeg">
           Tu navegador no soporta el reproductor de audio.
         </audio>
-        <div style="display: flex; gap: 14px; align-items: center; padding-top: 6px; border-top: 1px solid rgba(255,255,255,0.06); font-size: 12px; font-weight: 700;">
+        <div style="display: flex; gap: 14px; align-items: center; padding-top: 6px; border-top: 1px solid rgba(255,255,255,0.06); font-size: 12px; font-weight: 700; flex-wrap: wrap;">
           <a href="{yt_video_url}" target="_blank" rel="noopener" style="color: #ef4444; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
             🎬 Ver Vídeo en YouTube &rarr;
           </a>
           {short_link_html}
+          <a href="transcripts/guion_ep{episode_num:02d}.txt" target="_blank" rel="noopener" style="color: #38bdf8; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
+            📝 Transcripción &rarr;
+          </a>
         </div>
       </div>\n\n'''
         
